@@ -1,10 +1,10 @@
 # Olá, sou o Daniel 👋
 
-🎓 Estudante de Engenharia de Software
-🔐 Direcionando meus estudos para Pentest / Red Team
-💻 Trabalhando com Python, HTML/CSS e bancos de dados SQL/NoSQL
+• Estudante de Engenharia de Software
+• Direcionando meus estudos para Pentest / Red Team
+• Trabalhando com Python, HTML/CSS e bancos de dados SQL/NoSQL
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -14,15 +14,15 @@
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-## 📌 Em foco no momento
+## Em foco no momento
 
 Estudos de fundamentos de segurança da informação concluídos — agora avançando para Pentest / Red Team.
 
-## 📫 Contato
+## Contato
 
-- LinkedIn: [seu-linkedin-aqui]
-- E-mail: [seu-email-aqui]
+- LinkedIn: https://www.linkedin.com/in/daniel-amarante/
+- E-mail: danielamarantedev@gmail.com
 
-## 📊 Estatísticas
+## Estatísticas
 
 ![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=DanielAmaranteDev&show_icons=true&theme=radical)
