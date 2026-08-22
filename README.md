@@ -1,7 +1,7 @@
 # Olá, sou o Daniel 👋
 
 • Estudante de Engenharia de Software
-• Trabalho atualmente com Python, Java, HTML/CSS, JavaScript e bancos de dados SQL/NoSQL migrando para a área de Cibersegurança
+• Desenvolvedor Web migrando para a área de Cibersegurança
 
 ## Tecnologias
 
