@@ -1,4 +1,4 @@
-# Olá, me chamo Daniel Amarante Mendes Rodrigues 🫆
+# Olá, me chamo Daniel Amarante 📌
 
 bacharel em Engenharia de Software e desenvolvedor web, em transição para cibersegurança. Hoje meu foco é segurança ofensiva: pentest, análise de vulnerabilidades e Red Team.
 
