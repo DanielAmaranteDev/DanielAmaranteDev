@@ -1,6 +1,6 @@
-# Daniel Amarante
+# Olá, me chamo Daniel Amarante Mendes Rodrigues 🫆
 
-Bacharel em Engenharia de Software e desenvolvedor web, em transição para cibersegurança. Hoje meu foco é segurança ofensiva: pentest, análise de vulnerabilidades e Red Team.
+bacharel em Engenharia de Software e desenvolvedor web, em transição para cibersegurança. Hoje meu foco é segurança ofensiva: pentest, análise de vulnerabilidades e Red Team.
 
 Gosto de aprender fazendo e de deixar registrado o caminho. Tudo o que estudo vira anotação pública no [cyber-security-journey](https://github.com/DanielAmaranteDev/cyber-security-journey).
 
