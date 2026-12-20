@@ -1,27 +1,29 @@
-# Olá, sou o Daniel 👋
+# Daniel Amarante
 
-• Estudante de Engenharia de Software
-• Desenvolvedor Web migrando para a área de Cibersegurança
+Bacharel em Engenharia de Software e desenvolvedor web, em transição para cibersegurança. Hoje meu foco é segurança ofensiva: pentest, análise de vulnerabilidades e Red Team.
 
-## Tecnologias
+Gosto de aprender fazendo e de deixar registrado o caminho. Tudo o que estudo vira anotação pública no [cyber-security-journey](https://github.com/DanielAmaranteDev/cyber-security-journey).
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+### Agora
 
-## Em foco no momento
+- **CS50's Introduction to Cybersecurity** (Harvard), em andamento
+- **OverTheWire: Bandit**, no nível 12
+- **TryHackMe**, trilhas de fundamentos e Linux
+- Concluí o bootcamp **Cibersegurança do Zero à Prática** (DIO + Santander)
 
-Estudos de fundamentos de segurança da informação concluídos — agora avançando para Pentest / Red Team.
+### Projetos
 
-## Contato
+| Projeto | Sobre |
+|---------|-------|
+| [cyber-security-journey](https://github.com/DanielAmaranteDev/cyber-security-journey) | Anotações, laboratórios e desafios de segurança, do hardware ao pentest |
+| [Calculadora-de-datas](https://github.com/DanielAmaranteDev/Calculadora-de-datas) | Script em Python que calcula prazos em dias corridos, feito para um problema real do cartório onde trabalhei |
 
-- LinkedIn: https://www.linkedin.com/in/daniel-amarante/
-- E-mail: danielamarantedev@gmail.com
+### Ferramentas
 
-## Estatísticas
+**Segurança:** Kali Linux · Nmap · Metasploit · Hydra · Netcat  
+**Desenvolvimento:** Python · HTML · CSS · Git  
+**Banco de dados:** MySQL · SQLite · MongoDB
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=DanielAmaranteDev&show_icons=true&theme=radical)
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/daniel-amarante/) · danielamarantedev@gmail.com
